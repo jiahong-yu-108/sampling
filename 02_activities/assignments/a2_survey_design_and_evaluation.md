@@ -40,30 +40,45 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to understand why there is a high turnover rate among entry-level and lower-level employees. It aims to identify the main causes of workplace dissatisfaction. This information will help the human resources department create new strategies to keep employees longer.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target Population: All entry-level and lower-level employees currently working at the tech company or who left within the last six months.
+
+Sampling Frame: The company's central Human Resources database containing employee contact information.
+
+Sampling Units: The individual employees selected from the HR database.
+
+Observational Units: The individual employees who answer the survey.
+
+Overall Sampling Strategy: I will use stratified random sampling. I will divide the employee list by department, and then randomly select people from each department so every team is fairly represented.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Which department do you currently work in, or which did you most recently work in?
+
+2. How many months or years have you been working at this company?
+
+3. On a scale of 1 to 5, how satisfied are you with your current job?
+
+4. Do you feel your daily workload is manageable?
+
+5. How clearly does your direct manager communicate expectations to you?
+
+6. Do you feel there are clear opportunities for promotion and career growth here?
+
+7. On a scale of 1 to 5, how satisfied are you with your salary and benefits?
+
+8. What is the biggest challenge you face in your daily work?
+
+9. What is one specific thing the company could do to improve your experience?
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +86,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: It is a probability sample that uses a stratified design.
+2. Sample size: The initial field sample was about 50,000 households, resulting in 16,149 final respondents.
+3. Target population: All individuals aged 15 and older living in the 10 provinces of Canada, excluding full-time residents of institutions.
+4. Sampling frame: A list of households stratified at the province and census metropolitan area (CMA) level.
+5. Survey mode(s): Data was collected through an online Electronic Questionnaire (EQ) and through Computer-Assisted Telephone Interviewing (CATI).
+6. Timeline: Data collection happened from September 4, 2018, to December 28, 2018. The questions asked about activities in the past 12 months.
+7. Response rate: Approximately 16,149 valid responses were collected out of the 50,000 households contacted.
+8. Weights: Statistical weights were applied to the data to adjust for non-responses and to make sure the sample accurately represented the whole Canadian population.
+9. Data processing: The data was checked for consistency and logic flow. Survey answers were also securely linked to personal tax records to get accurate income data.
+10. Cleaning, imputation, etc.: Missing data was filled in using a "donor imputation" method. This was a nine-step process that found similar respondents to fill in missing answers for income, volunteering, and donations.
+11. Sources of error: Errors could happen from sampling variance, people choosing not to respond, or people misremembering their volunteering hours from the past year.
+12. Limitations, known biases, etc.: The 2018 survey cannot be directly compared to older cycles because introducing the online survey option changed how people answered. It also completely excludes people living in the three northern territories.
+13. Link to documentation: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
